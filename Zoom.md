@@ -1,7 +1,6 @@
-# Zoom
 Zoom Client Version 5.3.0 (52670.0921)
 
-## Zoom Poll
+# Zoom Poll
 
 Polls can only be created after the meeting started. You can start by clicking the "Polls" button from the Zoom client.
 
@@ -31,7 +30,7 @@ After saving the poll, you can see and start the poll from the Zoom client.
 
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/launch_polling.jpg)
 
-## Zoom Breakout Room
+# Zoom Breakout Room
 
 Setting up a breakout room is separate from starting it. When setting up, It is safer to manually assign breakout rooms when there are multiple instructors in the meeting (so that on instructor would be assigned to a group).
 
