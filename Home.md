@@ -2,7 +2,7 @@
 
 ## Zoom Poll
 
-Polls can only be created after the meeting started. You can start by clicking the "Poll" button from the Zoom client.
+Polls can only be created after the meeting started. You can start by clicking the "Polls" button from the Zoom client.
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/create_poll.jpg)
 
 Then, click the "Add a Question" button:
