@@ -39,4 +39,4 @@ Setting up a breakout room is separate from starting it. When setting up, It is 
 
 After creating the breakout room, you can modify options such as duration in the "Options" panel.
 
-![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_brooms/creat_brooms.jpg)
+![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_brooms/broom_options.jpg)
