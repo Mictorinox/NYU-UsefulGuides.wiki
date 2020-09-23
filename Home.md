@@ -1,17 +1,25 @@
 # Zoom
+
 ## Zoom Poll
+
 Polls can only be created after the meeting started. You can start by clicking the "Poll" button from the Zoom client.
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/create_poll.jpg)
+
 Then, click the "Add a Question" button:
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/create_poll_2.jpg)
+
 When it automatically jump to your web page, click the "Poll" tab on the page
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/poll_setting_1.jpg)
+
 Here you can see the existing polls, you can also add a poll
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/poll_setting_2.jpg)
+
 When adding or editing a poll, click on the question to make changes
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/poll_setting_3.jpg)
+
 There can be multiple questions for one poll, you can create more questions by duplicating existing ones
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/poll_setting_4.jpg)
+
 After saving the poll, you can see and start the poll from the Zoom client
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_poll/launch_polling.jpg)
 
