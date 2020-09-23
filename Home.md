@@ -33,7 +33,10 @@ After saving the poll, you can see and start the poll from the Zoom client
 
 ## Zoom Breakout Room
 
-It is safer to manually assign breakout rooms when there are multiple instructors in the meeting
-(so that on instructor would be assigned to a group)
+Setting up a breakout room is separate from starting it. When setting up, It is safer to manually assign breakout rooms when there are multiple instructors in the meeting (so that on instructor would be assigned to a group).
+
+![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_brooms/creat_brooms.jpg)
+
+After creating the breakout room, you can modify options such as duration in the "Options" panel.
 
 ![](https://github.com/Mictorinox/NYU-UsefulGuides/blob/master/resource/image/zoom_brooms/creat_brooms.jpg)
